@@ -45,12 +45,12 @@ Importing ENSEMBL annotations and salmon transcript counts
 ```{r, echo=FALSE}
 
 
-dr = "/..." #Full path to salmon quantification
+dr = "/..." #Full path to salmon quantification without / at the end
   ##Mus_musculus
   ##Drosophila_melanogaster
   ##Homo_sapiens
 organism <- "Homo_sapiens"
-gtf_file_path <- "/Volumes/data_ssd/Ref/h_sapiens/gencode.v49.annotation.gtf" # Gencode annotations
+gtf_file_path <- "..." # Gencode annotations
 
 
 HS<-"hsapiens_gene_ensembl"
